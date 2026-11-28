@@ -29,16 +29,16 @@ Computer Science Undergraduate | Aspiring AI/ML Engineer
 
 ---
 
+
 ### 🚀 Featured Projects
 
-| Project | Description |
-| :--- | :--- |
-| SpendSmart | Personal expense tracking application |
-| Multilingual Sentiment Analysis | Research on multilingual social media text |
-| Spam Detection | NLP-based spam classification system |
-| UniAssist | Campus service management platform |
-
-🔗 [Explore SpendSmart Live](https://spendxsmart.netlify.app)
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| BloomingEra | Interactive AR flower garden powered by real-time hand tracking and gesture recognition | [Live Demo](https://bloomingera.netlify.app) |
+| SpendSmart | Personal expense tracking application | [Live Demo](https://spendxsmart.netlify.app) |
+| Multilingual Sentiment Analysis | Published research on multilingual social media text | — |
+| Spam Detection | NLP-based spam classification system | — |
+| UniAssist | Campus service management platform | — |
 
 ---
 
